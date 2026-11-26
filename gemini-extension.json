@@ -1,0 +1,9 @@
+{
+  "name": "getkonnekted-find-book",
+  "version": "1.0.0",
+  "description": "Find and book South African businesses: barbers, salons, trades, property viewings, law firms",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "getkonnekted-find-book": { "httpUrl": "https://getkonnekted.com/api/mcp/business" }
+  }
+}

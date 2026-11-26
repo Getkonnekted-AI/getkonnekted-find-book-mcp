@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.getkonnekted/sa-business-booking",
+  "title": "GetKonnektED — Find & book South African businesses",
+  "description": "Find and book South African businesses: barbers, salons, trades, property viewings, law firms",
+  "version": "1.0.0",
+  "websiteUrl": "https://getkonnekted.com/",
+  "icons": [
+    { "src": "https://getkonnekted.com/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"], "theme": "light" },
+    { "src": "https://getkonnekted.com/icon-192.png", "mimeType": "image/png", "sizes": ["192x192"], "theme": "light" }
+  ],
+  "remotes": [ { "type": "streamable-http", "url": "https://getkonnekted.com/api/mcp/business" } ]
+}

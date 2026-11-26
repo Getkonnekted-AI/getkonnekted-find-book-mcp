@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "getkonnekted-find-book": { "httpUrl": "https://getkonnekted.com/api/mcp/business" }
+  }
+}
