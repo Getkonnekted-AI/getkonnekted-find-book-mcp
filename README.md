@@ -1,5 +1,7 @@
 # GetKonnektED — Find & book South African businesses (MCP server)
 
+[![mcptry](https://mcptry.com/badge/com.getkonnekted/sa-business-booking)](https://mcptry.com/servers/com.getkonnekted/sa-business-booking)
+
 Remote [Model Context Protocol](https://modelcontextprotocol.io) server that lets an AI assistant **find and book South African businesses**: barbers and salons, trades and repairs, property agencies and law firms. By [GetKonnektED](https://getkonnekted.com) (Konnektivity (Pty) Ltd t/a GetKonnektED, reg. 2026/363576/07).
 
 **Server URL:** `https://getkonnekted.com/api/mcp/business`. It uses Streamable HTTP, is free, and needs **no sign-in or key**.
